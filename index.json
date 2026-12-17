@@ -3,7 +3,7 @@
     "id": "com.demo.myfirstwidget",
     "version": "1.0.0",
     "name": "My First Widget",
-    "description": "A simple interactive widget",
+    "description": "My first interactive SAC custom widget",
     "newInstancePrefix": "MyFirstWidget",
     "vendor": "Demo",
     "eula": "",
@@ -12,7 +12,7 @@
       {
         "kind": "main",
         "tag": "my-first-widget",
-        "url": "https://YOUR_HOST/myfirstwidget.js",
+        "url": "https://nandhakishor-tech.github.io/sac-custom-widgets/myfirstwidget.js",
         "integrity": "",
         "ignoreIntegrity": true
       }
