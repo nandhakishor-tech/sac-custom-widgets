@@ -1,0 +1,21 @@
+
+{
+    "id": "com.demo.myfirstwidget",
+    "version": "1.0.0",
+    "name": "My First Widget",
+    "description": "A simple interactive widget",
+    "newInstancePrefix": "MyFirstWidget",
+    "vendor": "Demo",
+    "eula": "",
+    "license": "",
+    "webcomponents": [
+      {
+        "kind": "main",
+        "tag": "my-first-widget",
+        "url": "https://YOUR_HOST/myfirstwidget.js",
+        "integrity": "",
+        "ignoreIntegrity": true
+      }
+    ]
+  }
+  
